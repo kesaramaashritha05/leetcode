@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0720-longest-word-in-dictionary](https://github.com/kesaramaashritha05/leetcode/tree/master/0720-longest-word-in-dictionary) |
 | [0746-min-cost-climbing-stairs](https://github.com/kesaramaashritha05/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0817-linked-list-components](https://github.com/kesaramaashritha05/leetcode/tree/master/0817-linked-list-components) |
+| [0867-transpose-matrix](https://github.com/kesaramaashritha05/leetcode/tree/master/0867-transpose-matrix) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/kesaramaashritha05/leetcode/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0973-k-closest-points-to-origin](https://github.com/kesaramaashritha05/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/kesaramaashritha05/leetcode/tree/master/1046-last-stone-weight) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/kesaramaashritha05/leetcode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/kesaramaashritha05/leetcode/tree/master/0258-add-digits) |
+| [0867-transpose-matrix](https://github.com/kesaramaashritha05/leetcode/tree/master/0867-transpose-matrix) |
 | [1929-concatenation-of-array](https://github.com/kesaramaashritha05/leetcode/tree/master/1929-concatenation-of-array) |
 | [2293-min-max-game](https://github.com/kesaramaashritha05/leetcode/tree/master/2293-min-max-game) |
 ## Sorting
@@ -421,4 +423,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/kesaramaashritha05/leetcode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [3364-minimum-positive-sum-subarray](https://github.com/kesaramaashritha05/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
+## Matrix
+|  |
+| ------- |
+| [0867-transpose-matrix](https://github.com/kesaramaashritha05/leetcode/tree/master/0867-transpose-matrix) |
 <!---LeetCode Topics End-->
