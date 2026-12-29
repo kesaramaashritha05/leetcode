@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/kesaramaashritha05/leetcode/tree/master/0680-valid-palindrome-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/kesaramaashritha05/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/kesaramaashritha05/leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2576-find-the-maximum-number-of-marked-indices](https://github.com/kesaramaashritha05/leetcode/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 ## String
 |  |
 | ------- |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1838-frequency-of-the-most-frequent-element](https://github.com/kesaramaashritha05/leetcode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1903-largest-odd-number-in-string](https://github.com/kesaramaashritha05/leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/kesaramaashritha05/leetcode/tree/master/1962-remove-stones-to-minimize-the-total) |
+| [2576-find-the-maximum-number-of-marked-indices](https://github.com/kesaramaashritha05/leetcode/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 ## Array
 |  |
 | ------- |
@@ -115,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2215-find-the-difference-of-two-arrays](https://github.com/kesaramaashritha05/leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2293-min-max-game](https://github.com/kesaramaashritha05/leetcode/tree/master/2293-min-max-game) |
 | [2418-sort-the-people](https://github.com/kesaramaashritha05/leetcode/tree/master/2418-sort-the-people) |
+| [2576-find-the-maximum-number-of-marked-indices](https://github.com/kesaramaashritha05/leetcode/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [3364-minimum-positive-sum-subarray](https://github.com/kesaramaashritha05/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3693-climbing-stairs-ii](https://github.com/kesaramaashritha05/leetcode/tree/master/3693-climbing-stairs-ii) |
 | [3842-toggle-light-bulbs](https://github.com/kesaramaashritha05/leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -185,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/kesaramaashritha05/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/kesaramaashritha05/leetcode/tree/master/0367-valid-perfect-square) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/kesaramaashritha05/leetcode/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2576-find-the-maximum-number-of-marked-indices](https://github.com/kesaramaashritha05/leetcode/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -222,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/kesaramaashritha05/leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/kesaramaashritha05/leetcode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2418-sort-the-people](https://github.com/kesaramaashritha05/leetcode/tree/master/2418-sort-the-people) |
+| [2576-find-the-maximum-number-of-marked-indices](https://github.com/kesaramaashritha05/leetcode/tree/master/2576-find-the-maximum-number-of-marked-indices) |
 | [3842-toggle-light-bulbs](https://github.com/kesaramaashritha05/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
